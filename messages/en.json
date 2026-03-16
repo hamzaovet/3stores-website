@@ -1,0 +1,88 @@
+{
+  "navbar": {
+    "services": "Services",
+    "pricing": "Hosting Plans",
+    "whyUs": "Why Us",
+    "about": "About",
+    "contact": "Contact",
+    "support": "Support"
+  },
+  "hero": {
+    "headline": "Fast • Secure • Reliable",
+    "tagline": "Web Hosting Since 2006",
+    "description": "Experience premium Egyptian hosting solutions powered by European high-performance servers. Trusted by businesses for over 18 years.",
+    "ctaPlans": "View Hosting Plans",
+    "ctaContact": "Contact Support"
+  },
+  "services": {
+    "title": "Solutions for Every",
+    "titleAccent": "Scale",
+    "expertise": "Our Expertise",
+    "hosting": {
+      "title": "Web Hosting",
+      "description": "High-performance SSD hosting with 99.9% uptime and specialized Egyptian support."
+    },
+    "development": {
+      "title": "Website Development",
+      "description": "Custom-built modern websites tailored for businesses and individuals."
+    },
+    "seo": {
+      "title": "SEO Optimization",
+      "description": "Boost your search engine rankings and drive organic traffic to your site."
+    }
+  },
+  "pricing": {
+    "title": "Powerful Hosting",
+    "titleAccent": "Simplified",
+    "description": "Choose the perfect plan for your website. Reliable infrastructure with 99.9% uptime.",
+    "bestValue": "Best Value",
+    "cta": "Choose Plan",
+    "period": {
+      "year": "year",
+      "month": "month"
+    }
+  },
+  "whyChoose": {
+    "title": "Why Businesses Trust",
+    "titleAccent": "3Stores Hosting",
+    "description": "Since 2006, we've been providing industry-leading hosting solutions with a focus on stability, performance, and localized support for the Egyptian market.",
+    "years": "Years of Excellence"
+  },
+  "payment": {
+    "title": "Flexible",
+    "titleAccent": "Payment Methods",
+    "description": "We support a wide range of local and international payment options for your convenience."
+  },
+  "about": {
+    "title": "Empowering the",
+    "titleAccent": "Egyptian Web",
+    "legacyTitle": "Our Egyptian Legacy",
+    "legacyDescription": "Founded in 2006, 3Stores has grown from a local provider in Menouf to a leading national force in web hosting and development. We take pride in being a fully licensed Egyptian company, operating under the Ministry of Communications with Commercial Register 14302.",
+    "established": "Established",
+    "headquarters": "Headquarters",
+    "description1": "3Stores – ثري ستورز is not just a hosting company; we are your technology partners. Our team understands the unique challenges of the local market and provides solutions that bridge the gap between regional needs and international standards.",
+    "description2": "From individuals starting their first blog to large enterprises needing dedicated server clusters, we ensure every client receives the same level of professional support and uptime stability."
+  },
+  "contact": {
+    "title": "Get in",
+    "titleAccent": "Touch",
+    "description": "Our team is ready to help you with your hosting needs. Reach out to us through any of the following channels.",
+    "infoTitle": "Contact Information",
+    "phoneLabel": "Phone Numbers",
+    "emailLabel": "Email Address",
+    "officeLabel": "Head Office",
+    "supportTitle": "Need Quick Support?",
+    "supportDescription": "Connect directly with our technical support team via WhatsApp for immediate assistance with any of our services.",
+    "supportCTA": "Chat on WhatsApp",
+    "responseTime": "Response time: Usually within minutes"
+  },
+  "footer": {
+    "description": "Professional Egyptian web hosting company providing reliable and secure solutions since 2006. Licensed by the Ministry of Communications.",
+    "quickLinks": "Quick Links",
+    "contactTitle": "Contact Us",
+    "companyTitle": "Company Info",
+    "visitMain": "Visit Main Website",
+    "rights": "All rights reserved.",
+    "builtWith": "Built with"
+  }
+}
